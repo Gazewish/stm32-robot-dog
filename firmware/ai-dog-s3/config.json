@@ -1,0 +1,18 @@
+{
+    "type": "ai-dog-s3",
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "ai-dog-s3",
+            "sdkconfig_append": [
+                "CONFIG_BOARD_TYPE_AI_DOG_S3=y",
+                "CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y",
+                "CONFIG_PARTITION_TABLE_CUSTOM=y",
+                "CONFIG_PARTITION_TABLE_CUSTOM_FILENAME=\"partitions/v2/16m.csv\"",
+                "CONFIG_SPIRAM=y",
+                "CONFIG_SPIRAM_MODE_OCT=y",
+                "CONFIG_SPIRAM_SPEED_80M=y"
+            ]
+        }
+    ]
+}
