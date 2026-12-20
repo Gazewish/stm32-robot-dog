@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI 桌面小狗</string>
+    <string name="nav_chat">智能对话</string>
+    <string name="nav_memory">长期记忆</string>
+    <string name="nav_control">动作遥控</string>
+    <string name="nav_device">设备设置</string>
+</resources>

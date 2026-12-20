@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_page">#F4F6F9</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_oled">#0D1720</color>
+    <color name="primary">#0284C7</color>
+    <color name="primary_soft">#E0F2FE</color>
+    <color name="accent_cyan">#22D3EE</color>
+    <color name="accent_emerald">#10B981</color>
+    <color name="accent_emerald_soft">#D1FAE5</color>
+    <color name="accent_amber">#D97706</color>
+    <color name="accent_amber_soft">#FEF3C7</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="divider">#E2E8F0</color>
+    <color name="bubble_user">#0284C7</color>
+    <color name="bubble_dog">#FFFFFF</color>
+    <color name="danger">#DC2626</color>
+</resources>
